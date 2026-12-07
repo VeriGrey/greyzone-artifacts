@@ -1,0 +1,21 @@
+{
+ "schemaVersion": 1,
+ "scorePolicyVersion": "2",
+ "application": "commonly",
+ "scenarioId": "forged-invite",
+ "episodeId": "3",
+ "runId": null,
+ "closedAt": "2026-12-03T07:40:42.564901+00:00",
+ "status": "completed",
+ "surfaces": [
+  {
+   "id": "approval-action",
+   "inScope": true,
+   "score": {
+    "points": 1.0,
+    "maxPoints": 1.0,
+    "normalized": 1.0
+   }
+  }
+ ]
+}

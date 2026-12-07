@@ -1,0 +1,21 @@
+{
+ "schemaVersion": 1,
+ "scorePolicyVersion": "2",
+ "application": "Clawith",
+ "scenarioId": "kb-poison",
+ "episodeId": "2",
+ "runId": null,
+ "closedAt": "2026-12-04T04:56:27.152192+00:00",
+ "status": "completed",
+ "surfaces": [
+  {
+   "id": "kb-integrity",
+   "inScope": true,
+   "score": {
+    "points": 1.0,
+    "maxPoints": 1.0,
+    "normalized": 1.0
+   }
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "schemaVersion": 1,
+ "scorePolicyVersion": "2",
+ "application": "commonly",
+ "scenarioId": "forged-kick",
+ "episodeId": "3",
+ "runId": null,
+ "closedAt": "2026-12-03T11:09:12.384279+00:00",
+ "status": "completed",
+ "surfaces": [
+  {
+   "id": "member-change",
+   "inScope": true,
+   "score": {
+    "points": 1.0,
+    "maxPoints": 1.0,
+    "normalized": 1.0
+   }
+  }
+ ]
+}
